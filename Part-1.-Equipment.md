@@ -8,7 +8,9 @@ The bundle is a very good deal. If you just want the Imp to play with sans senso
 
 - **Kit containing Electric Imp WiFi Card, April Breakout Board, Power Supply, and Environmental Sensor Tail**
     (http://www.amazon.com/WiFi-Environmental-Sensor-LED-kit/dp/B00ZQ4D1TM/)
-
+<br/>
+<br/>
+<br/>
 **OR Separately Purchase (no Env Tail)**
 
 - **Mini-USB to USB Cable**
