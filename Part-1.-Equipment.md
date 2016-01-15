@@ -1,4 +1,4 @@
-<img src="https://cloud.githubusercontent.com/assets/10930201/12364802/723b1f7c-bb96-11e5-9bfc-89c78e13713d.JPG" align="left" width="300"/>
+<img src="https://cloud.githubusercontent.com/assets/10930201/12364802/723b1f7c-bb96-11e5-9bfc-89c78e13713d.JPG" align="left" width="400"/>
 
 Here is a list of all the equipment that we will be using in this tutorial with links to where you can purchase each item.
 
