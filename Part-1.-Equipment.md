@@ -11,6 +11,7 @@ The bundle is a very good deal. If you just want the Imp to play with sans senso
 <br/>
 <br/>
 <br/>
+<br/>
 **OR Separately Purchase (no Env Tail)**
 
 - **Mini-USB to USB Cable**
