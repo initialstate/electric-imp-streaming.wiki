@@ -1,0 +1,16 @@
+## Electric Imp Environmental Data Streaming
+
+- [Introduction](Home)
+- [**Part 1**: Equipment](Part-1.-Equipment)
+- [**Part 2**: Setting up the Imp and Breakout Board](Part-2.-Setting-up-the-Imp-and-Breakout-Board)
+    - [Create a Developer Account](Part-2.-Create-a-Developer-Account)
+    - [Connecting To WiFi](Part-2.-Connecting-To-WiFi)
+    - [Configure the IDE](Part-2.-Configure-the-IDE)
+- [**Part 3**: Adding Sensors](Part-3.-Adding-Sensors)
+    - [The Tail](Part-3.-The-Tail)
+    - [Env Tail Basics](Part-3.-Env-Tail-Basics)
+- [**Part 4**: Putting it All Together](Part-4.-Putting-it-All-Together)
+    - [Initial State](Part-4.-Initial-State)
+    - [The Device Code](Part-4.-The-Device-Code)
+    - [The Agent Code](Part-4.-The-Agent-Code)
+    - [Your Personal Dashboard](Part-4.-Your-Personal-Dashboard)
