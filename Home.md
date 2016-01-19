@@ -3,7 +3,7 @@
 
 #Introduction
 
-![arduinoyunmainpic](https://cloud.githubusercontent.com/assets/10930201/8780088/642f0972-2ecc-11e5-9c3f-3195ac4f5da8.png)
+![impmainpic](https://cloud.githubusercontent.com/assets/10930201/12425790/149d13ee-be9c-11e5-8a2f-a04d86c467a7.png)
 
 There are a lot of Internet-connected devices out there and the price is only going down. But usually the cheaper they are, the harder they are program and make secure. The Electric Imp is a platform paired with hardware that makes connecting to the Internet quickly, securely, and seamlessly a piece of cake. It does all the hard network work for you without you having to change a thing. That way, you can focus on what data you want it to collect and send.
 
