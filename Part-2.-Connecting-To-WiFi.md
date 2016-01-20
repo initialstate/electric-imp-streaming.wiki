@@ -13,8 +13,10 @@ Plug in the USB end of your miniUSB-to-USB cord to a power source - either your 
 </p>
 Your phone screen will start a countdown and then begin rapidly flashing. Hold the Imp card there until the screen stops flashing and the Imp card flashes green (about 15 seconds). You'll see the app switch to a loading screen that is completed once the Imp image is colored in. Once finished, it should say "Connection Complete" and show you a device ID.
 
-<p align="center>
-<img src="https://cloud.githubusercontent.com/assets/10930201/12458047/52625f8c-bf6d-11e5-8935-4ca6f209ce00.PNG" width="200"/>
+<p align="center">
+<img width="200" src="https://cloud.githubusercontent.com/assets/10930201/12458047/52625f8c-bf6d-11e5-8935-4ca6f209ce00.png" />
 </p>
 
 Now it's time to turn our attention back to the IDE.
+
+[<< Part 2: Create a Developer Account](Part-2.-Create-a-Developer-Account) - [Part 2: Configure the IDE >>](Part-2.-Configure-the-IDE)
