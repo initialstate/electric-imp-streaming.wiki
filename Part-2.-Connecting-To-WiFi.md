@@ -8,6 +8,13 @@ Now set your phone down and turn your attention back to the Imp - insert the Imp
 ![impandboard](https://cloud.githubusercontent.com/assets/10930201/12435379/c8035228-bed2-11e5-946b-efa5397ba5b8.png)
 
 Plug in the USB end of your miniUSB-to-USB cord to a power source - either your laptop or a USB wall adapter - and plug the other end into the Imp. _While the Imp is flashing red or green select "Send BlinkUp" and touch the bottom of the Imp card to your phone screen._ 
-<img width="200" src="https://cloud.githubusercontent.com/assets/10930201/12435545/c7b34b06-bed3-11e5-86c6-080b6fc9c0e5.png" align="center">
+<p align="center">
+<img width="200" src="https://cloud.githubusercontent.com/assets/10930201/12435545/c7b34b06-bed3-11e5-86c6-080b6fc9c0e5.png" />
+</p>
+Your phone screen will start a countdown and then begin rapidly flashing. Hold the Imp card there until the screen stops flashing and the Imp card flashes green (about 15 seconds). You'll see the app switch to a loading screen that is completed once the Imp image is colored in. Once finished, it should say "Connection Complete" and show you a device ID.
 
-Your phone screen will start a countdown and then begin rapidly flashing. Hold the Imp card there until the screen stops flashing and the Imp card flashes green (about 15 seconds).
+<p align="center>
+<img src="https://cloud.githubusercontent.com/assets/10930201/12458047/52625f8c-bf6d-11e5-8935-4ca6f209ce00.PNG" width="200"/>
+</p>
+
+Now it's time to turn our attention back to the IDE.
