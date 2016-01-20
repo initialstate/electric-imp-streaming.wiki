@@ -16,6 +16,7 @@ Your phone screen will start a countdown and then begin rapidly flashing. Hold t
 <p align="center">
 <img width="200" src="https://cloud.githubusercontent.com/assets/10930201/12458047/52625f8c-bf6d-11e5-8935-4ca6f209ce00.PNG" />
 </p>
+> Note: If the Imp doesn't flash green, make sure that your phone's screen is bright enough for it to receive the BlinkUp command. If that still doesn't work, check out the [Troubleshooting Page](https://electricimp.com/docs/troubleshooting/blinkup/).
 
 Now it's time to turn our attention back to the IDE.
 
