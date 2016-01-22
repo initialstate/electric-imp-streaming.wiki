@@ -1,5 +1,9 @@
 <img width="150" src="https://www.initialstate.com/images/initialstate-stack-medium.png" align="left">
-We want to stream all of our sensor data to a cloud service and have that service turn our data into a nice dashboard that we can access from our laptop or mobile device. That cloud service is [Initial State](https://www.initialstate.com/).
+
+
+We want to stream all of our sensor data to a cloud service and have that service turn our data into a nice dashboard that we can access from our laptop or mobile device. 
+
+That cloud service is [Initial State](https://www.initialstate.com/).
 
 ###Step 1: Register for Initial State Account
 Go to [https://www.initialstate.com/app#/register/](https://www.initialstate.com/app#/register/) and create a new account.
