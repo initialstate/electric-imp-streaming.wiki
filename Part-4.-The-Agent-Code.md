@@ -76,5 +76,6 @@ device.on("reading", manageReading);
 Here we are accessing the device readings and converting them to strings for streaming. We are also basing whether it is day or night on the light level and whether the pressure is rising or falling on the previous pressure.
 
 Now Build and Run!
+![impide](https://cloud.githubusercontent.com/assets/10930201/12519205/0194a190-c103-11e5-8915-87f8593810e9.png)
 
 [<< Part 4: The Device Code](Part-4.-The-Device-Code) - [Part 4: Your Personal Dashboard >>](Part-4.-Your-Personal-Dashboard)
