@@ -8,3 +8,5 @@ Pretty neat, huh? Well another cool thing about the Electric Imp is that during 
 And don't forget - with the Electric Imp IDE you can change your device's code on the fly, even if it's at home and you're at work!
 
 But did I really need to give you another reason to like the Imp after that light-programming, BlinkUp black magic?
+
+[<< Part 4: Your Personal Dashboard](Part-4.-Your-Personal-Dashboard)
