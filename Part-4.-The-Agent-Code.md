@@ -1,5 +1,7 @@
 Now copy the [envTailAgent.nut](https://github.com/InitialState/electric-imp-streaming/blob/master/envTailAgent.nut) file into your Agent code window:
-
+<p align="center">
+<img width="300" src="https://cloud.githubusercontent.com/assets/10930201/12519164/c7afe80e-c102-11e5-9336-6803c7ac51e6.png">
+</p>
 ```
 // Agent Code
 // Adapted from Electric Imp's "Weather Station" example: https://electricimp.com/docs/tails/weatherstation/
