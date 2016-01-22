@@ -1,3 +1,4 @@
+![](http://blog.initialstate.com/wp-content/uploads/2015/12/eimpis.png)
 So we have an internet-connected device that we can program over-the-air that also happens to be connected to a couple sensors. What on earth are we to do?
 
 Capture, stream, and visualize that data, of course!
