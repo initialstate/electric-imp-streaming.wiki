@@ -11,8 +11,14 @@ The "Workspace" is the area to the right of the toolbar. You'll notice that ther
 You can read more about the Electric Imp IDE, Agents, and Devices [here](https://electricimp.com/docs/gettingstarted/ide/).
 
 To test sending a message from your device, simply type
-`    server.log("Hello from the device!")` in the Device code pane on the right and click the "Build and Run" button. Look at the logs pane below the Agent and Device code panes to see
-`    [Device] Hello from the device!` print.
+```squirrel
+server.log("Hello from the device!")
+```
+in the Device code pane on the right and click the "Build and Run" button. Look at the logs pane below the Agent and Device code panes to see
+```squirrel
+[Device] Hello from the device!
+```
+print.
 
 At first this language might look familiar, but it's actually Electric Imp's own C-ish language called [Squirrel](https://electricimp.com/docs/squirrel/)!
 
