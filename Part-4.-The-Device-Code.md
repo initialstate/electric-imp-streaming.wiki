@@ -4,7 +4,7 @@ First, copy the [envTailDevice.nut](https://github.com/InitialState/electric-imp
 <p align="center">
 <img width="300" src="https://cloud.githubusercontent.com/assets/10930201/12519140/9527d086-c102-11e5-9c14-dcb8c4063741.png"></p>
 
-```
+```squirrel
 // Device Code
 // Adapted from Electric Imp's "Weather Station" example: https://electricimp.com/docs/tails/weatherstation/
 #require "Si702x.class.nut:1.0.0"
