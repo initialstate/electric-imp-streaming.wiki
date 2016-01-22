@@ -14,6 +14,8 @@ To test sending a message from your device, simply type
 `    server.log("Hello from the device!")` in the Device code pane on the right and click the "Build and Run" button. Look at the logs pane below the Agent and Device code panes to see
 `    [Device] Hello from the device!` print.
 
+At first this language might look familiar, but it's actually Electric Imp's own C-ish language called [Squirrel](https://electricimp.com/docs/squirrel/)!
+
 Now to actually read from some sensors!
 
 [<< Part 2: Connecting To WiFi](Part-2.-Connecting-To-WiFi) - [Part 3: Adding Sensors >>](Part-3.-Adding-Sensors)
