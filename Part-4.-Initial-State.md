@@ -56,6 +56,7 @@ Build and Run!
 <img width="235" alt="screen shot 2016-01-22 at 10 58 52 am" src="https://cloud.githubusercontent.com/assets/10930201/12517193/34e9eca0-c0f7-11e5-8407-d4d086705a8b.png" align="left">
 Go back to your Initial State account in your web browser. A new data bucket called “:smiling_imp: Electric Imp Test” should have shown up on the left in your log shelf (you may have to refresh the page). Click on this bucket and you'll see a tile that says "temperature" with a value of 72!
 
-You are now ready to start streaming real data from the Env Tail!
+You are now ready to start streaming real data from the Env Tail!  
+
 
 [<< Part 4: Putting it All Together](Part-4.-Putting-it-All-Together) - [Part 4: The Device Code >>](Part-4.-The-Device-Code)
