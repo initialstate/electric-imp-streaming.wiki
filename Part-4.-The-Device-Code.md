@@ -1,6 +1,8 @@
 Alright, now that we've gotten the hang of streaming _and_ we've learned how the Env Tail works, we're ready to stream real data!
 
 First, copy the [envTailDevice.nut](https://github.com/InitialState/electric-imp-streaming/blob/master/envTailDevice.nut) file to your Device code window:
+<p align="center">
+<img width="300" src="https://cloud.githubusercontent.com/assets/10930201/12519140/9527d086-c102-11e5-9c14-dcb8c4063741.png"></p>
 
 ```
 // Device Code
