@@ -2,7 +2,7 @@ Now copy the [envTailAgent.nut](https://github.com/InitialState/electric-imp-str
 <p align="center">
 <img width="300" src="https://cloud.githubusercontent.com/assets/10930201/12519164/c7afe80e-c102-11e5-9336-6803c7ac51e6.png">
 </p>
-```
+```squirrel
 // Agent Code
 // Adapted from Electric Imp's "Weather Station" example: https://electricimp.com/docs/tails/weatherstation/
 #require "InitialState.class.nut:1.0.0"
