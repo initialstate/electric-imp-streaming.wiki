@@ -9,4 +9,4 @@ And don't forget - with the Electric Imp IDE you can change your device's code o
 
 But did I really need to give you another reason to like the Imp after that light-programming, BlinkUp black magic?
 
-[<< Part 4: The Agent Code](Part-4.-The-Agent-Code)
+[<< Part 4: The Agent Code](Part-4.-The-Agent-Code) - [BONUS SECTION: Using the Nora Instead >>](BONUS-SECTION.-Using-the-Nora-Instead)
