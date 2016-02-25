@@ -1,6 +1,6 @@
 The Agent code is much more simple - mainly because we're doing all the heavy lifting on the Device side!
 
-**Be sure to put your unique Initial State Access Key on line 11.**
+**Be sure to put your unique Initial State Access Key on line 14.**
 
 Copy [noraAgent.nut](https://github.com/InitialState/electric-imp-streaming/blob/master/noraAgent.nut) into the Agent code section of the IDE:
 
