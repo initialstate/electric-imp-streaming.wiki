@@ -1,4 +1,4 @@
-<p align="center"><img width=50%" src="https://cloud.githubusercontent.com/assets/10930201/13303176/55970e52-db13-11e5-904c-00cfeb820863.png"></p>
+<p align="center"><img width=70%" src="https://cloud.githubusercontent.com/assets/10930201/13332337/1fd141a2-dbc7-11e5-9225-1d44ec9e7473.png"></p>
 
 The [Nora](https://electricimp.com/docs/hardware/resources/reference-designs/nora/) is also powered by Electric Imp, uses the same magical Blink Up technology and runs the same Squirrel. There are two major differences between the Nora and the April board:
 
