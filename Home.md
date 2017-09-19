@@ -22,4 +22,4 @@ In this step-by-step tutorial, you will:
 - turn that information into your personal dashboard that you can access on your laptop or mobile device
 
 
-[Part 1: Equipment >>](Part 1. Equipment)
+[Part 1: Equipment >>](Part-1.-Equipment)
