@@ -1,7 +1,7 @@
-#Electric Imp Environmental Data Streamer
+# Electric Imp Environmental Data Streamer
 ---
 
-#Introduction
+# Introduction
 
 ![impmainpic](https://cloud.githubusercontent.com/assets/10930201/12425790/149d13ee-be9c-11e5-8a2f-a04d86c467a7.png)
 
