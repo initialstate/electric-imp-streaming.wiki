@@ -5,17 +5,17 @@ We want to stream all of our sensor data to a cloud service and have that servic
 
 That cloud service is [Initial State](https://www.initialstate.com/).
 
-###Step 1: Register for Initial State Account
+### Step 1: Register for Initial State Account
 Go to [https://www.initialstate.com/app#/register/](https://www.initialstate.com/app#/register/) and create a new account.
 
-###Step 2: Include the Initial State Library
+### Step 2: Include the Initial State Library
 
 Include the [Initial State library](https://electricimp.com/docs/libraries/webservices/initialstate.1.0.0/) at the top of your Imp's Agent code:
 ```
 #require "InitialState.class.nut:1.0.0"
 ```
 
-###Step 3: Initialize the Streamer
+### Step 3: Initialize the Streamer
 
 In order to actually use the Initial State library, you'll have to initialize it with your account information. This is very easy, you just need your Initial State **Access Key**.
 
@@ -31,7 +31,7 @@ is <- InitialState("Your_Access_Key","impStreamTest",":smiling_imp: Electric Imp
 ```
 The first parameter must be replaced with **_your unique access key_** and is **required**. The second parameter is the **Bucket Key**, a hidden reference that tells us which bucket to send your data to. It is **optional**. The third parameter is the **Bucket Name**, the name of the bucket that you will actually see pop up in your Initial State account. It is also **optional**.
 
-###Step 5: Run an Example Stream
+### Step 4: Run an Example Stream
 
 Run the test script to make sure we can create a data stream to your Initial State account. Add the following _to your Agent code_:
 
@@ -56,7 +56,7 @@ is.sendEvent("temperature", 72, function(err, data) {
 
 Build and Run!
 
-###Step 6: Profit
+### Step 5: Profit
 
 <img width="235" alt="screen shot 2016-01-22 at 10 58 52 am" src="https://cloud.githubusercontent.com/assets/10930201/12517193/34e9eca0-c0f7-11e5-8407-d4d086705a8b.png" align="left">
 Go back to your Initial State account in your web browser. A new data bucket called “:smiling_imp: Electric Imp Test” should have shown up on the left in your log shelf (you may have to refresh the page). Click on this bucket and you'll see a tile that says "temperature" with a value of 72!
