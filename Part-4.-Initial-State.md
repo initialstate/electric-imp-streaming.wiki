@@ -3,10 +3,10 @@
 
 We want to stream all of our sensor data to a cloud service and have that service turn our data into a nice dashboard that we can access from our laptop or mobile device. 
 
-That cloud service is [Initial State](https://www.initialstate.com/).
+That cloud service is [Initial State](https://www.initialstate.com/?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Electric%20Imp%20Streaming%20-%20%5BSU%5D%20-%20webpage).
 
 ### Step 1: Register for Initial State Account
-Go to [https://www.initialstate.com/app#/register/](https://www.initialstate.com/app#/register/) and create a new account.
+Go to [https://api.init.st/auth/#/register/](https://api.init.st/auth/#/register/?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Electric%20Imp%20Streaming%20-%20%5BSU%5D%20-%20sign%20up) and create a new account.
 
 ### Step 2: Include the Initial State Library
 
