@@ -1,4 +1,4 @@
-Go to [Initial State](https://www.initialstate.com/app) and check out your new bucket entitled ":smiling_imp: Electric Imp + Env Tail".
+Go to [Initial State](https://www.initialstate.com/?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Electric%20Imp%20Streaming%20-%20%5BSU%5D%20-%20webpage) and check out your new bucket entitled ":smiling_imp: Electric Imp + Env Tail".
 
 The script only takes measurements every 5 minutes, so it'll be a little bit before you have a lot of data to look at, but after running for about an hour and a half I had a dashboard that looked like this:
 ![impdashboard](https://cloud.githubusercontent.com/assets/10930201/12518308/852e3bc0-c0fd-11e5-909a-4600707c6d65.png)
